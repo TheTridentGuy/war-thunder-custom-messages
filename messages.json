@@ -1,12 +1,15 @@
 {
-    "kill": "Returned to sender",
-    "severe_damage": "Warranty voided",
-    "critical_hit": "*SMACK*",
-    "hit": "Fuck you",
-    "landing": "Hired by RyanAir",
-    "kill_finishing_other": "Finished in him",
-    "kill_from_severe_damage": "Warranty claim denied",
-    "assist": "Some motherfucker stole your kill",
-    "capture": "This is our 'hood now, motherfuckers",
-    "kill_by_crash": "The ground remains undefeated"
+    "menu.csv": {
+        "exp_reasons/kill": "Returned to sender",
+        "exp_reasons/severe_damage": "Warranty voided",
+        "exp_reasons/critical_hit": "*SMACK*",
+        "exp_reasons/hit": "Fuck you",
+        "exp_reasons/landing": "Hired by Ryanair",
+        "exp_reasons/takeoff": "I hope you can land...",
+        "exp_reasons/kill_finishing_other": "Finished in him",
+        "exp_reasons/kill_from_severe_damage": "Warranty claim denied",
+        "exp_reasons/assist": "Some motherfucker stole your kill",
+        "exp_reasons/capture": "This is our 'hood now, motherfuckers",
+        "exp_reasons/kill_by_crash": "The ground remains undefeated"
+    }
 }
