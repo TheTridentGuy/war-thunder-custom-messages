@@ -19,6 +19,7 @@
         "death/aircrash": "Someone had their TCAS off...",
         "death/pilotDown": "Pilot is chunky salsa",
         "death/crashlanding": "Hired by Ryanair",
-        "dmg_msg/pilot_0": "Pilot is chunky salsa"
+        "death/cutTail": "Device unplugged",
+        "dmg_msg/pilot_0": "%s: pilot is chunky salsa"
     }
 }
