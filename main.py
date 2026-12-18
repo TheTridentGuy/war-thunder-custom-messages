@@ -28,6 +28,7 @@ if lang_path.is_dir():
             menu_csv = f.read()
             for key, value in messages.items():
                 menu_csv = re.sub(rf"""(?<={key}\";\")[^\"]+""", value, menu_csv)
+                print(f"Set {key} text to \"{value}\"...")
             f.seek(0)
             f.write(menu_csv)
             f.truncate()
