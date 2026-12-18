@@ -24,7 +24,9 @@ if lang_path.is_dir():
     with open("messages.json", "r") as f:
         files = json.load(f)
     for file, messages in files.items():
-        with open(lang_path / file, "r+") as f:
+        file = lang_path / file
+        print(f"Editing {file}...")
+        with open(file, "r+") as f:
             menu_csv = f.read()
             for key, value in messages.items():
                 menu_csv = re.sub(rf"""(?<={key}\";\")[^\"]+""", value, menu_csv)
@@ -32,6 +34,6 @@ if lang_path.is_dir():
             f.seek(0)
             f.write(menu_csv)
             f.truncate()
-            print("Wrote updated CSV.")
+        print("Wrote updated CSV.")
 else:
     print("Localization folder not found, restart client to generate it.")
