@@ -10,6 +10,15 @@
         "exp_reasons/kill_from_severe_damage": "Warranty claim denied",
         "exp_reasons/assist": "Some motherfucker stole your kill",
         "exp_reasons/capture": "This is our 'hood now, motherfuckers",
-        "exp_reasons/kill_by_crash": "The ground remains undefeated"
+        "exp_reasons/kill_by_crash": "Ground assist",
+        "exp_reasons/missile_evade": "Tax evasion"
+    },
+    "ui.csv": {
+        "death/landcrash": "The ground remains undefeated",
+        "death/drown": "Splash",
+        "death/aircrash": "Someone had their TCAS off...",
+        "death/pilotDown": "Pilot is chunky salsa",
+        "death/crashlanding": "Hired by Ryanair",
+        "dmg_msg/pilot_0": "Pilot is chunky salsa"
     }
 }
